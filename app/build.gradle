@@ -1,0 +1,17 @@
+plugins { id 'com.android.application' }
+
+android {
+    namespace 'local.reelguard'
+    compileSdk 35
+    defaultConfig {
+        applicationId 'local.reelguard'
+        minSdk 30
+        targetSdk 35
+        versionCode 3
+        versionName '1.2'
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+}

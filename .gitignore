@@ -1,0 +1,12 @@
+.gradle/
+build/
+build-native/
+app/build/
+local.properties
+*.jks
+*.keystore
+*.apk
+*.apksig
+.idea/
+.DS_Store
+*.log

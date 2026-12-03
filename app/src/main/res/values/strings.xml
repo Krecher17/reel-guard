@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Reel Guard</string>
+    <string name="service_description">Covers Instagram’s bottom Reels tab and returns you to the previous tab when a swipe selects the main Reels feed. Reels opened from messages remain available. Uses Instagram’s interface identifiers and selected tab state; does not record messages, screenshots, or browsing activity. No internet access. Disable this service at any time in Accessibility settings.</string>
+</resources>
