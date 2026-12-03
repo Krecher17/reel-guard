@@ -6,8 +6,6 @@ A small, offline Android app that blocks Instagram's main Reels feed while allow
 
 Version **1.2** uses black backgrounds, gold controls and accents, and silver text and icons. Instagram itself is not modified. No root access is required.
 
-<img src="docs/assets/reel-guard.png" alt="Reel Guard setup screen in black, gold, and silver" width="320">
-
 ## Features
 
 - Covers the bottom Reels button with a disabled **Blocked** control.
